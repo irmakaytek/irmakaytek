@@ -24,13 +24,12 @@ class Irmak:
     name     = "Irmak Aytekin"
     location = "Çanakkale, Türkiye 🇹🇷"
     school   = "ÇOMÜ — Computer Engineering (3rd year, graduating 2028)"
-    focus    = "Learning how artificial intelligence works 🧠"
+    focus    = "Learning how artificial intelligence works"
     learning = ["LLMs", "AI agents", "smolagents", "Local models with Ollama"]
-    before   = ["Game development (Godot, Unity)", "Web (PHP)", "Arduino"]
-    club     = "ÇOMÜ Software Development Club — Board Member"
+    experienced   = ["Game development (Godot, Unity)", "Web (PHP)", "Arduino"]
 
     def status(self):
-        return "Open to remote internship and job opportunities! 🚀"
+        return "Open to remote internship and job opportunities."
 ```
 
 ## 🟨 Currently Working On
