@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Irmak Aytekin" width="100%"/>
+  <img src="./banner.svg" alt="Irmak Aytekin" width="100%"/>
 </p>
 
 <p align="center">
@@ -88,9 +88,6 @@ class Irmak:
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=irmakaytek&hide_border=true&background=0D1117&ring=E63946&fire=FFC300&currStreakNum=38B000&currStreakLabel=FFC300&sideNums=E63946&sideLabels=C9D1D9&dates=8B949E&stroke=30363D"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=irmakaytek&bg_color=0D1117&color=FFC300&line=E63946&point=38B000&area=true&area_color=E63946&hide_border=true"/>
 </p>
 
 ## 🐍 Contribution Snake
