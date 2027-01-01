@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/irmak-aytekin"><img src="https://img.shields.io/badge/LinkedIn-E63946?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/irmak-aytekin-23353a325/"><img src="https://img.shields.io/badge/LinkedIn-E63946?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:irmakaytekin1088@gmail.com"><img src="https://img.shields.io/badge/Gmail-FFC300?style=for-the-badge&logo=gmail&logoColor=0D1117"/></a>
   <a href="https://citurinn.itch.io"><img src="https://img.shields.io/badge/itch.io-38B000?style=for-the-badge&logo=itchdotio&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=irmakaytek&label=Profile%20Views&color=E63946&style=for-the-badge"/>
